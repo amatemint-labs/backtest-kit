@@ -83,6 +83,11 @@ Then add it to a study: `indicators = ["stoch", "rsi", "macd", "my_tool"]`.
 A worked example: [`plugins/indicators/example_rsi_bands.pine`](../plugins/indicators/example_rsi_bands.pine)
 → [`example_rsi_bands.py`](../plugins/indicators/example_rsi_bands.py).
 
+### An optional plug-in folder in this repository
+
+[`plugins/assetfeed/`](../plugins/assetfeed/README.md) adds a daily market mood column from the AssetFeed
+API. It needs your own key and stays off unless `plugin_dirs` lists it.
+
 ## Signals
 
 A signal is an entry rule evaluated on every 1h bar. An **entry** is the first bar of each run of
